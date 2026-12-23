@@ -1,0 +1,21 @@
+[project]
+name = "ai-bootcamp-30"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dinesh", email = "dinesh19aug@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "configdict>=3.0.0",
+    "ollama>=0.6.5",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+ai-bootcamp-30 = "ai_bootcamp_30:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
